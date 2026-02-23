@@ -1,0 +1,23 @@
+{
+  "name": "mdhtml",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A simple CLI tool that converts Markdown files to HTML",
+  "main": "src/cli.js",
+  "bin": {
+    "mdhtml": "src/cli.js"
+  },
+  "scripts": {
+    "test": "node --test 'test/**/*.test.js'"
+  },
+  "keywords": [
+    "markdown",
+    "html",
+    "cli",
+    "converter"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "marked": "^17.0.3"
+  }
+}
